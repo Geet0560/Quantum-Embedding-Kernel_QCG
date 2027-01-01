@@ -34,7 +34,7 @@ pip install numpy pennylane matplotlib scikit-learn
 ## Usage
 - Clone this repository to your local machine.
 - Navigate to the directory containing the cloned repository.
-- Open the Jupyter Notebook file (Quantum_Machine_Learning_QEK.ipynb) using Jupyter Notebook or Jupyter Lab.
+- Open the Jupyter Notebook file (Quantum_Embedding_Kernels.ipynb) using Jupyter Notebook or Jupyter Lab.
 - Run the notebook cells sequentially to execute the code.
 
 ## Code Description
